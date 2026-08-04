@@ -1,4 +1,4 @@
-import {contactsArr as cA} from '/data.js'
+import {contactsArr as cA} from './data/data.js'
 
 const patternSearchInput = document.getElementById('pattern-search-input')
 const patternSearchSubmit = document.getElementById('pattern-search-submit')

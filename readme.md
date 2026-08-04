@@ -40,12 +40,21 @@ This project is ideal for learning DOM manipulation, event handling, array filte
 
 ```text
 Project2/
-│── data.js
+│── img
+    │── homepage.js
+│── data
+    │── data.js
 │── search.css
 │── search.html
 │── search.js
 └── README.md
 ```
+
+---
+
+## 📸 Preview
+
+<img src="./img/homepage.png" alt="Business Card Preview" width="700">
 
 ---
 
